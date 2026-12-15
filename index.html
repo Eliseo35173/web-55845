@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>55.845 | Mobiliario de Diseño Industrial & Herrería a Medida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVEGACIÓN SUPERIOR -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="brand-logo">
+        <div class="fe-badge">
+          <div class="fe-top"><span>26</span><span>FE</span></div>
+          <div class="fe-num">55845</div>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">55.845</span>
+          <span class="brand-sub">TALLER DE FABRICACIÓN DIRECTA</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#trabajos">Trabajos Realizados</a>
+        <a href="#a-medida">Diseño a Medida</a>
+        <a href="#historia">Historia</a>
+        <a href="#cotizador" class="btn-nav">Cotizar Proyecto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PORTADA / HERO -->
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-info">
+        <span class="eyebrow">TIGRE, BS. AS. • FABRICACIÓN DIRECTA</span>
+        <h1>Mobiliario de Diseño Industrial & Herrería a Medida</h1>
+        <p>Estructuras de caño continuo soldadas a escuadra y maderas macizas seleccionadas. Piezas sólidas, funcionales y pensadas para durar toda la vida.</p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn-primary">Ver Catálogo 2026</a>
+          <a href="#trabajos" class="btn-secondary">Trabajos Realizados</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="img/barra-banquetas.jpg" alt="Juego de mesa alta y banquetas 55.845" />
+        <div class="hero-tag">
+          <strong>26 FE — 55.845</strong>
+          <span>Hierro & Madera Maciza</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVISO TRANSPARENCIA DE PRECIOS -->
+  <div class="price-banner">
+    <div class="container">
+      <p><strong>Precios de referencia en medidas estándar:</strong> Todos nuestros muebles se fabrican a pedido. Cualquier variación en dimensiones, tipo de madera o terminación se verá reflejada en la cotización final.</p>
+    </div>
+  </div>
+
+  <!-- CATÁLOGO DE PRODUCTOS -->
+  <section id="catalogo" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">COLECCIÓN 2026</span>
+          <h2>Catálogo de Modelos</h2>
+        </div>
+        <div class="filters" id="filter-buttons">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="estanterias">Estanterías</button>
+          <button class="filter-btn" data-filter="mesas">Mesas & Barras</button>
+          <button class="filter-btn" data-filter="living">Living & Oficina</button>
+          <button class="filter-btn" data-filter="exterior">Exterior & Jardín</button>
+        </div>
+      </div>
+
+      <!-- GRILLA DINÁMICA DE PRODUCTOS -->
+      <div class="products-grid" id="products-grid"></div>
+    </div>
+  </section>
+
+  <!-- TRABAJOS REALIZADOS / PROYECTOS ESPECIALES -->
+  <section id="trabajos" class="section bg-sand">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">HECHO EN NUESTRO TALLER • TIGRE</span>
+          <h2>Trabajos Realizados</h2>
+        </div>
+        <p style="max-width: 460px; font-size: 13px; color: var(--gray-text);">
+          Piezas reales fabricadas a pedido para nuestros clientes. Si te gusta alguno de estos proyectos, lo replicamos o adaptamos a tus medidas.
+        </p>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- PROYECTO 1: BARRA MÓVIL PARRILLERA -->
+        <article class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="img/trabajo-barra-1.jpg" alt="Barra móvil parrillera con banquetas 55.845" />
+            <span class="product-badge">Quincho & Parrilla</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Barra Móvil Parrillera + Banquetas</h3>
+            <p>Barra con ruedas reforzadas, manija lateral de caño, estante inferior de madera maciza, rejilla de metal desplegado y juego de banquetas con sello grabado 55.845.</p>
+            <div class="card-actions">
+              <button type="button" class="btn-card-outline" onclick="abrirTrabajo('barra-parrillera')">Ver fotos (3)</button>
+              <a href="https://wa.me/5491163692069?text=Hola%2055.845!%20Vi%20la%20Barra%20M%C3%B3vil%20Parrillera%20en%20Trabajos%20Realizados%20y%20quiero%20pedir%20presupuesto." target="_blank" class="btn-card-wa">Pedir cotización</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROYECTO 2: PARRILLA CHULENGO -->
+        <article class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="img/trabajo-chulengo-1.jpg" alt="Parrilla Chulengo a medida 55.845" />
+            <span class="product-badge">Herrería Parrillera</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Parrilla Chulengo con Refractarios</h3>
+            <p>Construcción reforzada con base de ladrillos refractarios, emparrillado desmontable combinado (varilla redonda + metal desplegado), tapa con cadena de tope y pintura alta temperatura.</p>
+            <div class="card-actions">
+              <button type="button" class="btn-card-outline" onclick="abrirTrabajo('chulengo')">Ver fotos (3)</button>
+              <a href="https://wa.me/5491163692069?text=Hola%2055.845!%20Vi%20la%20Parrilla%20Chulengo%20en%20Trabajos%20Realizados%20y%20quiero%20consultar%20precio." target="_blank" class="btn-card-wa">Pedir cotización</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROYECTO 3: MESAS DE LUZ -->
+        <article class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="img/trabajo-mesaluz-1.jpg" alt="Mesas de luz hierro y madera 55.845" />
+            <span class="product-badge">Dormitorio</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Par de Mesas de Luz con Cajón</h3>
+            <p>Estructura lateral en caño negro satinado, cajón superior en madera maciza con herraje clásico y estante inferior de apoyo.</p>
+            <div class="card-actions single-action">
+              <a href="https://wa.me/5491163692069?text=Hola%2055.845!%20Vi%20las%20Mesas%20de%20Luz%20en%20Trabajos%20Realizados%20y%20quiero%20pedir%20presupuesto." target="_blank" class="btn-card-wa">Pedir cotización</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISEÑO A MEDIDA Y MADERAS -->
+  <section id="a-medida" class="section">
+    <div class="container custom-grid">
+      <div class="custom-text">
+        <span class="eyebrow">CONFIGURACIÓN PERSONALIZADA</span>
+        <h2>Diseño a Medida</h2>
+        <p>Cada espacio exige proporciones exactas. Diseñamos y producimos cada modelo adaptándolo a las dimensiones que tu proyecto necesita, con uniones desbastadas a mano y precisión milimétrica.</p>
+        
+        <div class="specs-list">
+          <div class="spec-item">
+            <h4>Estructura en Acero</h4>
+            <p>Caño estructural continuo soldado a escuadra y pulido al ras. Terminación en negro satinado, mate o microtexturado.</p>
+          </div>
+          <div class="spec-item">
+            <h4>Maderas Macizas de 1"</h4>
+            <p>Trabajamos con <strong>Pino seleccionado, Kiri, Guayubira y Petiribí</strong>, tratadas con triple sellado poliuretánico resistente a líquidos y manchas.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="custom-media">
+        <img src="img/maderas.jpg" alt="Muestras de maderas macizas Guayubira, Petiribí, Kiri y Pino" />
+        <div class="wood-legend">
+          <span>GUAYUBIRA</span>
+          <span>•</span>
+          <span>PETIRIBÍ</span>
+          <span>•</span>
+          <span>KIRI</span>
+          <span>•</span>
+          <span>PINO</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUESTRA HISTORIA -->
+  <section id="historia" class="section bg-sand">
+    <div class="container story-grid">
+      <div class="story-image">
+        <img src="img/estanteria-ambientada.jpg" alt="Estantería industrial 55.845 ambientada" />
+      </div>
+      <div class="story-content">
+        <span class="eyebrow">EL TALLER EN TIGRE</span>
+        <h2>Nuestra Historia</h2>
+        <p><strong>55.845</strong> nació en el patio de casa a partir de un curso de soldadura que compartí con mi viejo. Lo que arrancó como una curiosidad de taller se transformó rápidamente en pasión absoluta por la nobleza del hierro y la madera.</p>
+        <p>Hoy combinamos el trabajo artesanal pieza por pieza con el diseño y la funcionalidad comercial, produciendo en Tigre mobiliario sólido, a medida y pensado para durar toda la vida.</p>
+        <div class="badge-100">
+          <span class="circle-100">100%</span>
+          <span>FABRICACIÓN ARTESANAL A MEDIDA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COTIZADOR DIRECTO A WHATSAPP -->
+  <section id="cotizador" class="section bg-brown">
+    <div class="container quote-box">
+      <div class="quote-header">
+        <span class="eyebrow light">PRESUPUESTOS SIN CARGO</span>
+        <h2>Pedí tu cotización a medida</h2>
+        <p>Completá los datos de lo que tenés en mente y te armamos el mensaje directo para enviarnos por WhatsApp.</p>
+      </div>
+
+      <form id="whatsapp-form" class="quote-form">
+        <div class="form-group">
+          <label for="tipo-mueble">¿Qué mueble buscás?</label>
+          <select id="tipo-mueble" required>
+            <option value="Estantería Mural a Medida">Estantería Mural a Medida</option>
+            <option value="Mesa Auxiliar en C (Guayubira)">Mesa Auxiliar en "C" para Sillón</option>
+            <option value="Banco de Exterior / Jardín">Banco de Exterior / Jardín</option>
+            <option value="Escritorio Minimalista Industrial">Escritorio Minimalista Industrial</option>
+            <option value="Rack TV Industrial">Rack TV Industrial</option>
+            <option value="Juego de Mesa Alta / Barra + Banquetas">Juego de Mesa Alta / Barra + Banquetas</option>
+            <option value="Barra Móvil Parrillera / Chulengo">Barra Móvil Parrillera / Chulengo</option>
+            <option value="Diseño 100% Personalizado / Otro">Diseño 100% Personalizado / Otro</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="medidas">Medidas aproximadas (Ancho x Alto x Prof.)</label>
+          <input type="text" id="medidas" placeholder="Ej: 1,50m x 0,85m x 0,55m (o estándar)" />
+        </div>
+
+        <div class="form-group">
+          <label for="madera">Madera preferida</label>
+          <select id="madera">
+            <option value="A definir / Asesorarme">A definir / Quiero asesoramiento</option>
+            <option value="Guayubira">Guayubira</option>
+            <option value="Petiribí">Petiribí</option>
+            <option value="Kiri">Kiri</option>
+            <option value="Pino seleccionado">Pino seleccionado</option>
+            <option value="Solo hierro / Chapa">Solo hierro / Chapa</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="comentarios">Detalles extra (color de hierro, cantidad, envío)</label>
+          <input type="text" id="comentarios" placeholder="Ej: Hierro negro satinado, envío a Zona Norte" />
+        </div>
+
+        <button type="submit" class="btn-whatsapp">Enviar consulta por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER / CONTACTO -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>55.845</h3>
+        <p>Mobiliario de Diseño Industrial & Herrería a Medida.<br>Tigre, Buenos Aires, Argentina.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://wa.me/5491163692069" target="_blank">WhatsApp: 11 6369 2069</a>
+        <a href="https://instagram.com/55845.studio" target="_blank">Instagram: @55845.studio</a>
+        <a href="mailto:eliseoperezsentous@gmail.com">eliseoperezsentous@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DETALLE DE PRODUCTO -->
+  <div id="product-modal" class="modal hidden">
+    <div class="modal-backdrop" id="modal-close-bg"></div>
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn">&times;</button>
+      <div class="modal-body" id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
